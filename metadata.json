@@ -1,0 +1,6 @@
+{
+  "name": "Raghav's Coaching Centre",
+  "description": "Tuition centre in Basavanagudi, Bengaluru for Class 7–12, PU, CET and JEE coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
